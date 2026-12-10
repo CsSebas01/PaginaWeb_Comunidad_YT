@@ -432,7 +432,7 @@ export default function Home() {
                 </div>
               </div>
               <a
-                href="https://discord.gg/mGteNbjhU"
+                href="https://discord.gg/w2369JEyQR"
                 target="_blank"
                 rel="noreferrer"
                 className="block w-full rounded-2xl bg-gradient-to-r from-blue-500 to-cyan-400 py-3 text-center font-bold text-white transition hover:brightness-110"
